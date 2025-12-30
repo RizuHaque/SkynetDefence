@@ -1,0 +1,12 @@
+# Ignore everything in cwd except .gitignore file
+/*
+!.gitignore
+
+# Ignore everywhere
+*.DS_Store
+
+# More excpetions
+!/README.md
+!/Assets/
+!/Packages/
+!/ProjectSettings/
